@@ -1,0 +1,43 @@
+{
+  "name": "location-tracking-app",
+  "version": "1.0.0",
+  "description": "Real-time group location sharing application",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "server": "ts-node --project tsconfig.server.json server/index.ts",
+    "dev:server": "ts-node-dev --respawn --transpile-only --project tsconfig.server.json server/index.ts",
+    "server:dev": "ts-node-dev --respawn --transpile-only --project tsconfig.server.json server/index.ts"
+  },
+  "dependencies": {
+    "next": "^14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "express": "^4.18.2",
+    "socket.io": "^4.6.1",
+    "socket.io-client": "^4.6.1",
+    "mongoose": "^8.0.3",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "leaflet": "^1.9.4",
+    "react-leaflet": "^4.2.1",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@types/react": "^18.2.46",
+    "@types/react-dom": "^18.2.18",
+    "@types/express": "^4.17.21",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/leaflet": "^1.9.8",
+    "@types/cors": "^2.8.17",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0"
+  }
+}
+
